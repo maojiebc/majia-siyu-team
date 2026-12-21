@@ -1,9 +1,9 @@
 ---
 name: majia-siyu
-description: 私域专家团 · 马甲实战丨免费版（/siyu）。零门槛直接写出可复制发送的朋友圈、社群群发/群公告、企业微信新客欢迎语，并提供门店私域 5 步快速健康度自检表。先分清拍板老板与执行运营双视角，全程讲人话反 AI 腔。
+description: "【马甲实战】私域专家团（私域专家团 · 马甲实战丨免费版，/siyu）—— 由超级马甲（@maojiebc）一线实战沉淀的门店私域与企业微信文案助手。零门槛直接写出可复制发送的朋友圈、社群群发/群公告、企业微信新客欢迎语，并提供门店私域 5 步快速健康度自检表，分清拍板老板与执行运营双视角，全程讲人话反 AI 腔。"
 license: MIT
 metadata:
-  version: "3.0.0"
+  version: "3.0.1"
   author: "超级马甲 / maojiebc"
   homepage: https://github.com/maojiebc/majia-siyu-team
 ---
@@ -63,7 +63,17 @@ metadata:
 | **月度私域日历与品牌语料记忆** | — | ✅ `.majia-siyu/brand-memory.json` 跨月记住业态、毛利底线、禁用词与有效钩子 |
 | **顾客管理系统（SCRM）选型核价** | — | ✅ 实时联网核验在售状态、官方报价、履约负面风险与来源留证 |
 
-> **如何获取完整版**：打开腾讯 **WorkBuddy → 技能市场 → 搜索 `私域专家团 · 马甲实战丨完整版`** 即可按月订阅调用（¥9/月）。
+> **如何获取完整版与全系矩阵**：打开腾讯 **WorkBuddy → 技能市场 → 搜索 `马甲实战` 或 `私域专家团 · 马甲实战丨完整版`** 即可按月订阅调用（`9 元/月`）。
+
+## 五、【马甲实战】五大精品 Skill 全家桶矩阵
+
+| 产品系列 | 核心解决场景 | 公开免费体验仓 | WorkBuddy 付费完整版（`9 元/月`） |
+|---|---|---|---|
+| **私域专家团** | 门店引流加微、朋友圈/群发/欢迎语、加盟店长一页纸执行卡与品牌记忆 | [maojiebc/majia-siyu-team](https://github.com/maojiebc/majia-siyu-team) | `私域专家团 · 马甲实战丨完整版` |
+| **会员数据顾问** | 连锁会员指标口径、复购流失公式、五层 55 表会员数据仓与双视角月报 | [maojiebc/majia-huiyuan](https://github.com/maojiebc/majia-huiyuan) | `会员数据顾问 · 马甲实战丨完整版` |
+| **观远 BI** | 观远七组件命令行统一查数建卡、分块取数核验、口径签字单与数据流治理 | [maojiebc/majia-guanyuan](https://github.com/maojiebc/majia-guanyuan) | `观远 BI · 马甲实战丨完整版` |
+| **会议纪要卡片** | 冗长会议录音稿与周报一键提炼为高清视觉长图与多主题汇报卡片 | [maojiebc/majia-meeting-svg](https://github.com/maojiebc/majia-meeting-svg) | `会议纪要卡片 · 马甲实战丨完整版` |
+| **ChatCut口播** | 中文口播视频废片气口智能粗剪、字幕节奏对齐与时间线直接写回 | [maojiebc/majia-chatcut-koubo](https://github.com/maojiebc/majia-chatcut-koubo) | `ChatCut口播 · 马甲实战丨完整版` |
 
 ## 👤 作者 / 联系
 

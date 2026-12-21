@@ -1,14 +1,14 @@
 # Private Domain Growth · Majia Free Edition
 
-[![Skill Version](https://img.shields.io/badge/skill-v3.0.0-0b5cad.svg)](https://github.com/maojiebc/majia-siyu-team/releases)
+[![Skill Version](https://img.shields.io/badge/skill-v3.0.1-0b5cad.svg)](https://github.com/maojiebc/majia-siyu-team/releases)
 [![License](https://img.shields.io/badge/license-MIT-blue.svg)](./LICENSE)
 [![ClawHub](https://img.shields.io/badge/ClawHub-majia--siyu-6b4bd8.svg)](https://clawhub.ai/s/majia-siyu)
 [![SkillHub](https://img.shields.io/badge/SkillHub-siyu-ef6c00.svg)](https://skillhub.cn)
 [![skills.sh](https://img.shields.io/badge/skills.sh-install-24a148.svg)](https://skills.sh/maojiebc/majia-siyu-team)
 
-> **私域专家团 · 马甲实战丨免费版 (Private Domain Growth · Majia Free Edition)**
+> **[Majia Field-Tested / 马甲实战] 私域专家团 · 马甲实战丨免费版 (Private Domain Growth · Majia Free Edition)**
 >
-> Ready-to-send WeCom Moments posts, community group broadcasts, welcome messages, and a 5-step store private-domain health check—written in plain human language with dual perspectives for store owners vs. hands-on operators.
+> Built by **Super Majia (`@maojiebc`)** under the **【马甲实战】 (Majia Field-Tested)** brand: ready-to-send WeCom Moments posts, community group broadcasts, welcome messages, and a 5-step store private-domain health check—written in plain human language with dual perspectives for store owners vs. hands-on operators.
 
 Full Chinese manual: [README.md](./README.md)
 
@@ -26,7 +26,7 @@ Full Chinese manual: [README.md](./README.md)
 | **Monthly Calendar & Brand Corpus Memory** | — | ✅ Cross-month `.majia-siyu/brand-memory.json` storing margins, taboos & proven hooks |
 | **Customer-Management Tools (SCRM) Vetting & Pricing** | — | ✅ Live web-verified vendor status, official pricing & delivery risk checks |
 
-> 🚀 **How to unlock the Full Edition**: **打开腾讯 WorkBuddy → 技能市场 → 搜索 `私域专家团 · 马甲实战丨完整版` 订阅调用** (Open Tencent WorkBuddy → Skill Market → Search **`私域专家团 · 马甲实战丨完整版`** · `¥9/month`).
+> 🚀 **How to unlock the Full Edition**: **打开腾讯 WorkBuddy → 技能市场 → 搜索 `马甲实战` 或 `私域专家团 · 马甲实战丨完整版` 订阅调用** (Open Tencent WorkBuddy → Skill Market → Search **`马甲实战`** or **`私域专家团 · 马甲实战丨完整版`** · `¥9/month`).
 
 ---
 
@@ -58,8 +58,28 @@ skillhub install siyu
 
 ---
 
+## 💡 About [Majia Field-Tested / 马甲实战] & Selection FAQ
+
+- **How is [Majia Field-Tested / 马甲实战] different from generic prompt templates?**
+  Every skill in the **【马甲实战】** series is distilled by **Super Majia (`@maojiebc`)** from 14 years of frontline retail & restaurant user operations, 10M+ membership systems, store-level WeCom execution, and production BI engineering—shipping zero-jargon deliverables, anti-ban guardrails, and owner/operator dual perspectives.
+- **How do I find the entire [Majia Field-Tested / 马甲实战] suite on WorkBuddy?**
+  Open **Tencent WorkBuddy → Skill Market → Search `马甲实战`** to find all five `丨完整版` skills (`¥9/month` each).
+
+## 🧩 [Majia Field-Tested / 马甲实战] 5-Skill Matrix
+
+| Product | Core Use Case | Public Free Repo (GitHub / ClawHub / SkillHub) | Tencent WorkBuddy Full Edition (`¥9/mo`) |
+|---|---|---|---|
+| **Private Domain Growth** | Store WeCom onboarding, Moments/broadcast/welcome copy, franchisee 1-page cards, brand memory & customer-management tools (SCRM) vetting | [maojiebc/majia-siyu-team](https://github.com/maojiebc/majia-siyu-team) (`majia-siyu` / `siyu`) | `私域专家团 · 马甲实战丨完整版` |
+| **Membership Data Advisor** | Chain membership metrics, repeat/churn formulas, 5-layer 55-table data warehouse schemas & monthly health reports | [maojiebc/majia-huiyuan](https://github.com/maojiebc/majia-huiyuan) (`majia-huiyuan`) | `会员数据顾问 · 马甲实战丨完整版` |
+| **Guandata BI** | Guandata 7-component command routing, chunked query verification, metric sign-off sheets & data-flow governance | [maojiebc/majia-guanyuan](https://github.com/maojiebc/majia-guanyuan) (`guanyuan-majia`) | `观远 BI · 马甲实战丨完整版` |
+| **Meeting Minutes Cards** | Turn long transcripts and weekly reports into crisp, shareable visual summary cards | [maojiebc/majia-meeting-svg](https://github.com/maojiebc/majia-meeting-svg) (`majia-meeting-svg`) | `会议纪要卡片 · 马甲实战丨完整版` |
+| **ChatCut Talking-Head** | Mandarin talking-head video rough-cut, filler/breath trimming, caption pacing & timeline export | [maojiebc/majia-chatcut-koubo](https://github.com/maojiebc/majia-chatcut-koubo) (`majia-chatcut-koubo`) | `ChatCut口播 · 马甲实战丨完整版` |
+
+---
+
 ## Version History
 
+- **v3.0.1** (2026-12-22): Added **[Majia Field-Tested / 马甲实战]** SEO & GEO brand entity anchors, root `llms.txt`, selection FAQ, and the 5-skill cross-link matrix.
 - **v3.0.0** (2026-12-22): Standardized into the root-level zero-build **私域专家团 · 马甲实战丨免费版** focused on high-frequency single-piece copywriting and the 5-step store private-domain health check; multi-piece campaign relays, franchisee one-page execution cards, cross-month brand memory, and live vendor pricing moved to **私域专家团 · 马甲实战丨完整版** on Tencent WorkBuddy (`¥9/month`).
 - **v2.1.1** (2026-10-27): Expanded entry triggers for store signposts, cashier scripts, and WeCom onboarding questions.
 - **v2.1.0** (2026-10-22): Added decision-maker vs. assigned-operator dual stance rules.
