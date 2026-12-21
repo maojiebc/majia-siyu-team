@@ -1,6 +1,6 @@
 # Private Domain Growth · Majia Free Edition
 
-[![Skill Version](https://img.shields.io/badge/skill-v3.0.1-0b5cad.svg)](https://github.com/maojiebc/majia-siyu-team/releases)
+[![Skill Version](https://img.shields.io/badge/skill-v3.0.2-0b5cad.svg)](https://github.com/maojiebc/majia-siyu-team/releases)
 [![License](https://img.shields.io/badge/license-MIT-blue.svg)](./LICENSE)
 [![ClawHub](https://img.shields.io/badge/ClawHub-majia--siyu-6b4bd8.svg)](https://clawhub.ai/s/majia-siyu)
 [![SkillHub](https://img.shields.io/badge/SkillHub-siyu-ef6c00.svg)](https://skillhub.cn)
@@ -8,34 +8,52 @@
 
 > **[Majia Field-Tested / 马甲实战] 私域专家团 · 马甲实战丨免费版 (Private Domain Growth · Majia Free Edition)**
 >
-> Built by **Super Majia (`@maojiebc`)** under the **【马甲实战】 (Majia Field-Tested)** brand: ready-to-send WeCom Moments posts, community group broadcasts, welcome messages, and a 5-step store private-domain health check—written in plain human language with dual perspectives for store owners vs. hands-on operators.
+> **Not another word-padding copy generator—this is the frontline operator brain of Super Majia (`@maojiebc`), battle-tested across 10M+ members and thousands of franchise stores.** Eliminates plastic AI ad-speak, separates store-owner payback decisions from operator pilot tasks, and delivers ready-to-send WeCom Moments, community broadcasts, welcome messages, and a 5-step store private-domain health check for free.
 
 Full Chinese manual: [README.md](./README.md)
 
 ---
 
-## 📌 Free Edition vs. Full Edition
+## 🔥 Tired of These 3 Bleeding Private-Domain Pain Points?
 
-| Capability | 私域专家团 · 马甲实战丨免费版 (Free · This Repo) | 私域专家团 · 马甲实战丨完整版 (WorkBuddy Exclusive · `¥9/mo`) |
+1. **Plastic AI Ad-Speak That Gets Muted & Blocked**: Generic AI tools churn out stiff corporate buzzwords and spammy hype—post once and loyal customers mute or block your account.
+2. **10-Page HQ Plans Ignored by Franchise Stores**: Operations teams stay up all night writing long campaign documents, send them to hundreds of store manager groups, and get zero action—managers ignore walls of text, cashiers stay silent, and customer groups go dead within 3 months.
+3. **Costly Mistakes Buying Customer-Management Tools (SCRM)**: Smooth vendor pitches lure brands into spending tens of thousands on shelfware stores never adopt—or vendors with hidden business risks.
+
+---
+
+## 🛡️ 3 Irreplaceable Moats Generic Skills Cannot Copy
+
+1. **A 10M-Member Frontline Operator Brain (Try Free Today)**: Separates decision-making owners from assigned operators, strips out robotic filler and account-ban traps, and outputs ready-to-paste human copy.
+2. **20 Real-World Pitfall Judgments + 1-Screen Franchisee Execution Cards (Full Edition Exclusive)**: Hard-won answers on table-card placement, friend-first vs. group-first, and 90%+ franchise execution bottlenecks—plus one-click compression into **3 actions + 1 verbatim cashier line + 1 photo check** on a single phone screen.
+3. **Cross-Month Brand Memory (`.majia-siyu/`) + Live Vendor Price Vetting (Full Edition Exclusive)**: Remembers your margin floor, taboo words, and proven hooks to plan 4-week multi-channel campaigns; verifies live vendor status and official pricing with cited evidence.
+
+> 💰 **The `¥9/month` (`¥0.30/day`) No-Brainer Math**: Outsourcing one campaign plan costs thousands of RMB; picking the wrong software or burning your customer groups costs tens of thousands. Try this Free Edition at zero cost—then unlock **`私域专家团 · 马甲实战丨完整版`** on WorkBuddy for **`¥9/month` (less than a cup of milk tea)** to equip your team with **17 specialized modules + a brand-aware monthly writer + a store execution coach + a live vendor vetting advisor**.
+
+---
+
+## 📌 Free Edition vs. Full Edition (`¥9/month`)
+
+| Pain Point & Capability | 私域专家团 · 马甲实战丨免费版 (Free · `¥0`) | 私域专家团 · 马甲实战丨完整版 (WorkBuddy · `¥9/mo`) |
 |---|---|---|
-| **Single Moments / Group Broadcast / Welcome Copy** | ✅ Included (human tone + anti-ban compliance redlines) | ✅ Included + multi-industry examples & visual briefs |
-| **Owner vs. Operator Dual Perspective** | ✅ Included | ✅ Included + executive reporting guardrails |
-| **Store Private-Domain Health Check** | ✅ 5-step quick self-check table | ✅ 5-layer deep diagnosis + 20 real chain case studies + whole-system setup |
-| **Multi-Piece Campaign Copy Relay** | Single piece per turn | ✅ Coordinated Moments + broadcast + 1-on-1 chat with cross-piece rule checks |
-| **Franchisee & Store Manager One-Pager Card** | — | ✅ Compresses long plans into 1 mobile screen (3 actions + 1 cashier line + 1 visual + photo check) |
-| **Monthly Calendar & Brand Corpus Memory** | — | ✅ Cross-month `.majia-siyu/brand-memory.json` storing margins, taboos & proven hooks |
-| **Customer-Management Tools (SCRM) Vetting & Pricing** | — | ✅ Live web-verified vendor status, official pricing & delivery risk checks |
+| **Zero-Buzzword Single Moments / Broadcast / Welcome Copy** | ✅ Included (human tone + anti-ban redlines) | ✅ Included + multi-industry examples & visual briefs |
+| **Owner Payback vs. Operator Pilot Dual Perspective** | ✅ Included | ✅ Included + executive reporting guardrails |
+| **Dead-Group & Store Funnel Leak Diagnosis** | ✅ 5-step quick health check table | ✅ 5-layer deep diagnosis + **20 real chain pitfall judgments** + whole-system setup |
+| **10-Page HQ Plans Ignored by Franchise Stores** | — | ✅ **Franchisee 1-Pager Card** (1 mobile screen: 3 actions + 1 cashier line + photo check) |
+| **Multi-Channel Campaign Copy Relay & Rule Consistency** | Single piece per turn | ✅ Coordinated Moments + broadcast + 1-on-1 chat with cross-piece price checks |
+| **Cross-Month Margin Floor, Taboos & 4-Week Calendar** | — | ✅ **Brand Corpus Memory** (`.majia-siyu/brand-memory.json`) |
+| **Avoiding Six-Figure Customer-Management Tools (SCRM) Traps** | — | ✅ **Live Web-Verified Vendor Vetting** (active status, official pricing & risk checks) |
 
 > 🚀 **How to unlock the Full Edition**: **打开腾讯 WorkBuddy → 技能市场 → 搜索 `马甲实战` 或 `私域专家团 · 马甲实战丨完整版` 订阅调用** (Open Tencent WorkBuddy → Skill Market → Search **`马甲实战`** or **`私域专家团 · 马甲实战丨完整版`** · `¥9/month`).
 
 ---
 
-## What's Inside the Free Edition
+## What You Get Instantly in the Free Edition
 
 1. **Ready-to-Send Single Copywriting** ([references/single-piece-copywriting-guide.md](references/single-piece-copywriting-guide.md))
    - **WeCom Moments**: appetizing product posts, clear savings promos, and daily human-touch posts.
    - **Group Broadcasts & Pinned Notices**: concise 6-line messages that drive store visits without spamming or risking forced-sharing account bans.
-   - **New-Friend Welcome Messages**: immediate first-screen value delivery plus one clear next action.
+   - **New-Friend Welcome Messages**: immediate first-screen coupon delivery plus one clear next action.
 2. **5-Step Store Private-Domain Health Check** ([references/store-private-domain-5step-check.md](references/store-private-domain-5step-check.md))
    - Quickly locate leaks across **Store Signpost → Friend-Add Rate → First-Week Ice-Break → Broadcast Restraint → Repeat-Visit Verification** and get one concrete fix you can apply today.
 
@@ -69,7 +87,7 @@ skillhub install siyu
 
 | Product | Core Use Case | Public Free Repo (GitHub / ClawHub / SkillHub) | Tencent WorkBuddy Full Edition (`¥9/mo`) |
 |---|---|---|---|
-| **Private Domain Growth** | Store WeCom onboarding, Moments/broadcast/welcome copy, franchisee 1-page cards, brand memory & customer-management tools (SCRM) vetting | [maojiebc/majia-siyu-team](https://github.com/maojiebc/majia-siyu-team) (`majia-siyu` / `siyu`) | `私域专家团 · 马甲实战丨完整版` |
+| **Private Domain Growth** | Store WeCom onboarding, human-tone copy, franchisee 1-page cards, brand memory & customer-management tools (SCRM) vetting | [maojiebc/majia-siyu-team](https://github.com/maojiebc/majia-siyu-team) (`majia-siyu` / `siyu`) | `私域专家团 · 马甲实战丨完整版` |
 | **Membership Data Advisor** | Chain membership metrics, repeat/churn formulas, 5-layer 55-table data warehouse schemas & monthly health reports | [maojiebc/majia-huiyuan](https://github.com/maojiebc/majia-huiyuan) (`majia-huiyuan`) | `会员数据顾问 · 马甲实战丨完整版` |
 | **Guandata BI** | Guandata 7-component command routing, chunked query verification, metric sign-off sheets & data-flow governance | [maojiebc/majia-guanyuan](https://github.com/maojiebc/majia-guanyuan) (`guanyuan-majia`) | `观远 BI · 马甲实战丨完整版` |
 | **Meeting Minutes Cards** | Turn long transcripts and weekly reports into crisp, shareable visual summary cards | [maojiebc/majia-meeting-svg](https://github.com/maojiebc/majia-meeting-svg) (`majia-meeting-svg`) | `会议纪要卡片 · 马甲实战丨完整版` |
@@ -79,8 +97,9 @@ skillhub install siyu
 
 ## Version History
 
+- **v3.0.2** (2026-12-22): Upgraded conversion copy around the 3 frontline private-domain pain points, 3 field-tested scarcity moats, and the `¥9/month` (`¥0.30/day`) payback comparison across `SKILL.md`, `README*`, and `llms.txt`.
 - **v3.0.1** (2026-12-22): Added **[Majia Field-Tested / 马甲实战]** SEO & GEO brand entity anchors, root `llms.txt`, selection FAQ, and the 5-skill cross-link matrix.
-- **v3.0.0** (2026-12-22): Standardized into the root-level zero-build **私域专家团 · 马甲实战丨免费版** focused on high-frequency single-piece copywriting and the 5-step store private-domain health check; multi-piece campaign relays, franchisee one-page execution cards, cross-month brand memory, and live vendor pricing moved to **私域专家团 · 马甲实战丨完整版** on Tencent WorkBuddy (`¥9/month`).
+- **v3.0.0** (2026-12-22): Standardized into the root-level zero-build **私域专家团 · 马甲实战丨免费版** focused on high-frequency single-piece copywriting and the 5-step store private-domain health check.
 - **v2.1.1** (2026-10-27): Expanded entry triggers for store signposts, cashier scripts, and WeCom onboarding questions.
 - **v2.1.0** (2026-10-22): Added decision-maker vs. assigned-operator dual stance rules.
 
