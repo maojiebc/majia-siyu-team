@@ -2,6 +2,11 @@
 
 本项目遵循 [keep-a-changelog](https://keepachangelog.com/) 与语义化版本规范。
 
+## [3.0.3] - 2026-12-22
+
+### 变更
+- 全系双轨品牌命名统一精简为 **`私域专家团 · 马甲实战Free`**（英文 **`Private Domain Growth · Majia Free`**）与 **`私域专家团 · 马甲实战Pro`**（英文 **`Private Domain Growth · Majia Pro`**），同步更新五大精品 Skill 互链矩阵。
+
 ## [3.0.2] - 2026-12-22
 
 ### 优化（销冠级痛点暴击与稀缺壁垒转化升级）
