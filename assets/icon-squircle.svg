@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <clipPath id="sqClip"><rect width="512" height="512" rx="114"/></clipPath>
+    <linearGradient id="bgC" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FAF8F3"/>
+      <stop offset="100%" stop-color="#EFECE4"/>
+    </linearGradient>
+    <filter id="dropC" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="8" stdDeviation="10" flood-color="#1E2028" flood-opacity="0.09"/>
+    </filter>
+  </defs>
+  <g clip-path="url(#sqClip)">
+    <rect width="512" height="512" fill="url(#bgC)"/>
+    <rect x="402" y="86" width="22" height="22" rx="6" fill="#1677FF"/>
+    
+        <g filter="url(#dropC)">
+          <path d="M 232 204 H 366 A 42 42 0 0 1 408 246 V 326 A 42 42 0 0 1 366 368 H 352 L 372 406 L 314 368 H 232 A 42 42 0 0 1 190 326 V 246 A 42 42 0 0 1 232 204 Z" fill="#1677FF"/>
+          <path d="M 146 116 H 302 A 46 46 0 0 1 348 162 V 250 A 46 46 0 0 1 302 296 H 198 L 136 340 L 152 296 H 146 A 46 46 0 0 1 100 250 V 162 A 46 46 0 0 1 146 116 Z" fill="#192230"/>
+          <rect x="152" y="176" width="144" height="22" rx="11" fill="#F6F3EC" opacity="0.88"/>
+          <rect x="152" y="218" width="96" height="22" rx="11" fill="#F6F3EC" opacity="0.62"/>
+          <path d="M 386 104 Q 386 132 414 132 Q 386 132 386 160 Q 386 132 358 132 Q 386 132 386 104 Z" fill="#1677FF"/>
+        </g>
+    <rect x="1.5" y="1.5" width="509" height="509" rx="112.5" fill="none" stroke="#DFDBD0" stroke-width="3"/>
+  </g>
+</svg>

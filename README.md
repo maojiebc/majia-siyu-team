@@ -1,5 +1,7 @@
 # 私域专家团 · 马甲实战Free
 
+<p><img src="assets/icon-squircle.svg" alt="私域专家团 · 马甲实战Free" width="80"></p>
+
 [![Skill Version](https://img.shields.io/badge/skill-v3.0.3-0b5cad.svg)](https://github.com/maojiebc/majia-siyu-team/releases)
 [![License](https://img.shields.io/badge/license-MIT-blue.svg)](./LICENSE)
 [![ClawHub](https://img.shields.io/badge/ClawHub-majia--siyu-6b4bd8.svg)](https://clawhub.ai/s/majia-siyu)
